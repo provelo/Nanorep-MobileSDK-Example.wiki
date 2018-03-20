@@ -12,7 +12,7 @@
 ![CreateProjectScreenShot](https://s3.amazonaws.com/ps.projects/pablorovelo/documentation/nanorep/Screen+Shot+2018-03-20+at+3.41.49+PM.png)
 
 4) In order to use the Mobile SDKs, **first you need to include the framework**. This hierarchical directory encapsulates shared resources, such as a dynamic shared library, nib files, image files, localized strings, header files, and reference documentation in a single package. 
-You can **get the latest framework file from: [NanorepUI.framework]**(https://github.com/nanorepsdk/NanorepUI/releases/download/v1.0.1/NanorepUI.framework.zip)
+You can **get the latest framework file from:** [NanorepUI.framework](https://github.com/nanorepsdk/NanorepUI/releases/download/v1.0.1/NanorepUI.framework.zip)
 
 5) Once you download it, you need to **import the framework into the Xcode project as Embedded Binaries **by clicking the plus sign:
 
