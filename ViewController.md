@@ -60,12 +60,9 @@ You want to have a button that calls the SDK controller. For this we will start 
 
 ![Search Demo 2](https://s3.amazonaws.com/ps.projects/pablorovelo/documentation/nanorep/Screen+Shot+2018-03-20+at+5.11.27+PM.png)
 
-![Search Demo 2](https://s3.amazonaws.com/ps.projects/pablorovelo/documentation/nanorep/Screen+Shot+2018-03-20+at+5.11.27+PM.png)
-
 ![Search Demo 3](https://s3.amazonaws.com/ps.projects/pablorovelo/documentation/nanorep/Screen+Shot+2018-03-20+at+5.11.42+PM.png)
 
-![Search Demo 3](https://s3.amazonaws.com/ps.projects/pablorovelo/documentation/nanorep/Screen+Shot+2018-03-20+at+5.12.34+PM.png)
-
+![Search Demo 4](https://s3.amazonaws.com/ps.projects/pablorovelo/documentation/nanorep/article.png)
 
 
 
