@@ -1,9 +1,12 @@
 Welcome to the Nanorep-Search-iOS wiki!
 
+First you can get the framwork file from: [NanorepUI.framework](https://github.com/nanorepsdk/NanorepUI/releases/download/v1.0.1/NanorepUI.framework.zip)
+
 
 In the ViewController.m
 
-Import `#import <NanorepUI/NanorepUI.h>`
+Import 
+`#import <NanorepUI/NanorepUI.h>`
 
 
 ```
