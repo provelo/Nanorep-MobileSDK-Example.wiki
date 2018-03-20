@@ -4,7 +4,9 @@ Go to the AppDelegate.h file and import the framework.
 
 You want to have a button that calls the SDK controller. For this we will start by adding a button.
 
-1) Go to Main.storyboard and add a button into the controller
+1) Go to Main.storyboard and add a button into the View Controller
+
+![Button](https://s3.amazonaws.com/ps.projects/pablorovelo/documentation/nanorep/Screen+Shot+2018-03-20+at+4.17.44+PM.png)
 
 2) Connect the button and the ViewController by selecting the button on the Main.storyboard, click control and drag the button into the ViewController.
 
@@ -48,3 +50,47 @@ You want to have a button that calls the SDK controller. For this we will start 
     [self.navigationController pushViewController:controller animated:YES];
 }
 ```
+
+
+![Search Demo 1](https://s3.amazonaws.com/ps.projects/pablorovelo/documentation/nanorep/SearchDemo.mov)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
