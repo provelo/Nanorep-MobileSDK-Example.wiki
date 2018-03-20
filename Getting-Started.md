@@ -18,15 +18,15 @@ You can get the latest framework file from: [NanorepUI.framework](https://github
 
 ![CreateProjectScreenShot](https://s3.amazonaws.com/ps.projects/pablorovelo/documentation/nanorep/Screen+Shot+2018-03-20+at+3.56.31+PM.png)
 
-6) Select `Add Others` on the bottom left corner.
+6) Select ``Add Others`` on the bottom left corner.
 
 ![CreateProjectScreenShot](https://s3.amazonaws.com/ps.projects/pablorovelo/documentation/nanorep/Screen+Shot+2018-03-20+at+3.56.48+PM.png)
 
-7) Check ``Copy items if needed``
+7) Check ``Copy items if needed`` and click on ``Finish``
 
 ![CreateProjectScreenShot](https://s3.amazonaws.com/ps.projects/pablorovelo/documentation/nanorep/Screen+Shot+2018-03-20+at+3.57.16+PM.png)
 
-8) You should see the Embedded Binaries in the Xcode Project like this:
+You should see the Embedded Binaries in the Xcode Project like this:
 
 ![CreateProjectScreenShot](https://s3.amazonaws.com/ps.projects/pablorovelo/documentation/nanorep/Screen+Shot+2018-03-20+at+3.57.27+PM.png)
 
